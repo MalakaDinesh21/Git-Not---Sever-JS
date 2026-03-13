@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="welcome-heading">
+    <h1 id="welcome-heading" class="title">Welcome</h1>
+   
+    <label class="field" for="nameInput">
+      <span class="field__label">Enter Your Full Name</span>
+      <input id="nameInput" class="field__input" type="text" autocomplete="name" placeholder="Your name" />
+    </label>
+
+    <button id="greetButton" class="btn" type="button">Submit</button>
+
+    <div id="greeting" class="greeting" aria-live="polite"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
